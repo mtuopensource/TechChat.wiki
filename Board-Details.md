@@ -39,7 +39,7 @@ Vary: Accept
             "id": "5a90dce254c3262d5ddc042c",
             "board": "<LazyReference(<class 'api.models.BoardModel.Board'>, ObjectId('5a9040cf86f14a01b0824029'))>",
             "title": "Another Post",
-            "content": "Parse, validate, manipulate, and display dates and times in JavaScript.",
+            "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec consequat suscipit auctor. Fusce sit amet metus auctor, mattis neque a, cursus nisl. Etiam eget convallis mi.",
             "author": "<LazyReference(<class 'api.models.UserModel.User'>, ObjectId('5a906dd954c32647b599ee0b'))>",
             "date_created": "2018-02-23T22:32:50.304000Z",
             "date_updated": "2018-02-23T22:32:50.304000Z",
