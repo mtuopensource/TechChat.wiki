@@ -1,7 +1,7 @@
 ### Request
 `GET /api/boards/<id>/`  
 
-### Response
+### Sample Response
 ```json
 HTTP 200 OK
 Allow: GET, PUT, PATCH, DELETE, HEAD, OPTIONS
